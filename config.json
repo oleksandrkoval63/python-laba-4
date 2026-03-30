@@ -1,0 +1,7 @@
+{
+   "input_file": "SteveJobs_v5.txt",
+   "dest_lang": "de",
+   "module": "gtrans4_async",
+   "out": "screen",
+   "sentences": 5
+}
